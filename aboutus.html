@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Technolodia</title>
+
+  <style>
+    body, html {
+      overflow-x: hidden;
+      margin: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(to bottom, #041824 0%, #000 40%, #000 100%);
+      background-attachment: fixed;
+      color: white;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: black;
+      padding: 15px 50px;
+      box-shadow: 0 2px 15px rgba(0, 255, 200, 0.2);
+    }
+
+    .left-section {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 50px;
+      height: 50px;
+      filter: drop-shadow(0 0 12px #36f1cd);
+    }
+
+    .site-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #36f1cd;
+      text-shadow: 0 0 10px #36f1cd;
+    }
+
+    .auth-buttons button {
+      background-color: #36f1cd;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 18px;
+      margin-left: 10px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* About Section */
+    .about-section {
+      max-width: 900px;
+      margin: 80px auto 40px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .about-section h1 {
+      color: #36f1cd;
+      font-size: 2.4rem;
+      text-shadow: 0 0 15px #36f1cd;
+      margin-bottom: 20px;
+    }
+
+    .about-section p {
+      font-size: 1.1rem;
+      line-height: 1.8rem;
+      opacity: 0.9;
+      margin-bottom: 20px;
+    }
+
+    /* Back to Menu Button */
+    .back-container {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .back-btn {
+      display: inline-block;
+      padding: 12px 22px;
+      background: #00f5d4;
+      color: #000;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #02c9ad;
+    }
+
+    /* Hover Menu */
+    .logo-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .hover-menu {
+      display: none;
+      position: absolute;
+      top: 55px;
+      left: 0;
+      background: #06242e;
+      padding: 10px 15px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(54, 241, 205, 0.5);
+      z-index: 1000;
+      white-space: nowrap;
+    }
+
+    .hover-menu a {
+      text-decoration: none;
+      color: #36f1cd;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .logo-title:hover .hover-menu {
+      display: block;
+    }
+
+    /* Location Image Container */
+    .location-container {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto 60px;
+      text-align: center;
+    }
+
+    .location-img {
+      max-width: 100%;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 255, 200, 0.2);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.8);
+      color: #999;
+      font-size: 0.9rem;
+      margin-top: auto;
+      width: 100%;
+    }
+
+    .animate-glow {
+    animation: pulseGlow 2s infinite ease-in-out;
+    }
+
+    @keyframes pulseGlow {
+    0% {
+        filter: drop-shadow(0 0 5px #36f1cd);
+    }
+    50% {
+        filter: drop-shadow(0 0 15px #36f1cd);
+    }
+    100% {
+        filter: drop-shadow(0 0 5px #36f1cd);
+    }
+    }
+
+  </style>
+</head>
+
+<script>
+    window.addEventListener("DOMContentLoaded", () => {
+        document.querySelector(".logo").classList.add("animate-glow");
+        document.querySelector(".site-title").classList.add("animate-glow"); // NEW
+        });
+</script>
+
+<body>
+  <header class="navbar">
+    <div class="left-section">
+      <div class="logo-title">
+        <img src="technolodia logo.png" alt="Technolodia Logo" class="logo">
+        <h1 class="site-title">Technolodia</h1>
+
+        <div class="hover-menu">
+          <a href="aboutus.html">About Us</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-buttons">
+      <button onclick="window.location.href='login.html'">Login</button>
+      <button onclick="window.location.href='signup.html'">Sign Up</button>
+    </div>
+  </header>
+
+  <div class="about-section">
+    <h1>About Technolodia</h1>
+    <p>Technolodia is dedicated to providing top-quality computer accessories for gamers,
+      students, and professionals...</p>
+    <p>Our catalog includes mechanical keyboards, precision mice, and immersive monitors...</p>
+    <p>At Technolodia, we aim to combine technology, creativity, and innovation...</p>
+  </div>
+
+  <!-- Location Image Only -->
+  <div class="location-container">
+    <img src="TIP loc.png" alt="Our Location" class="location-img">
+  </div>
+
+  <div class="back-container">
+    <a href="index.html" class="back-btn">← Back to Menu</a>
+  </div>
+
+  <footer>
+    <p>© 2025 Technolodia | Contact: support@technolodia.com</p>
+  </footer>
+
+</body>
+</html>
